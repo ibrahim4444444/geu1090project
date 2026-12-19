@@ -1,0 +1,30 @@
+=== Water Tank Simulator ===
+--- Tank data ---
+Tank length (m): 4
+Tank width (m): 5
+Tank height (m): 3
+Starting water level (0 to 3.0 m): 1
+Hours to simulate (1 to 168): 3
+--- Flow rates ---
+Hour 1 - inflow (m3/h): 10
+Hour 1 - outflow (m3/h): 4
+Hour 2 - inflow (m3/h): 10
+Hour 2 - outflow (m3/h): 4
+Hour 3 - inflow (m3/h): 10
+Hour 3 - outflow (m3/h): 4
+
+Tank capacity: 60.00 m3
+
+--- Hourly results ---
+Hour  Volume(m3)  Level(m)   Status
+   1       26.00      1.30   NORMAL
+   2       32.00      1.60   NORMAL
+   3       38.00      1.90   NORMAL
+
+--- Summary ---
+Highest level : 1.90 m
+Lowest level  : 1.30 m
+Average level : 1.60 m
+Total overflow: 0.00 m3
+Total shortage: 0.00 m3
+Alerts: none
